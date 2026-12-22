@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+
+CDN="https://generator.ryuu.lol/files/linux"
+
+printf '%s\n' "Use the universal Linux setup (SteamOS, Arch, CachyOS, Bazzite, Mint, Ubuntu):"
+printf '%s\n' "  curl -fsSL ${CDN}/linux-setup | sh"
+printf '%s\n' ""
+printf '%s\n' "Redirecting..."
+exec sh -c "curl -fsSL '${CDN}/linux-setup' | sh"
