@@ -32,9 +32,9 @@
     },
     "RyuuManifestToolV2.exe": {
       "url": "https://raw.githubusercontent.com/ryuulol/rmt/main/windows/RyuuManifestToolV2.exe",
-      "size": 7271936,
-      "md5": "030bca5261041db0ef71125cd817cf40",
-      "sha256": "cdd8fd50f80411d37b394ebffe20320872256c19d9e6970ef2df7645a47c3e79"
+      "size": 7417856,
+      "md5": "e460ec7e139ff15cc7a417beb354c82e",
+      "sha256": "13c4b5cd8ea3e30e8054a7ac11cfbe4c2d626089d289bab3237800ad915955f4"
     }
   }
 }
