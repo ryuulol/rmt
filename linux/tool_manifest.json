@@ -29,6 +29,12 @@
       "size": 75636703,
       "md5": "011c27de2721fcf316bbd7e833e9559d",
       "sha256": "3327392d5bb686c8296325bb39d352a425955f936b7d5f1d01638aa6d2131197"
+    },
+    "RyuuManifestToolV2.exe": {
+      "url": "https://raw.githubusercontent.com/ryuulol/rmt/main/windows/RyuuManifestToolV2.exe",
+      "size": 7271936,
+      "md5": "90b3dd11643716a565e34af698e9471b",
+      "sha256": "323850efec2f1b6ad8e07e08b87098244a659c4d6e7ce1d2c478b73b42d78e81"
     }
   }
 }
