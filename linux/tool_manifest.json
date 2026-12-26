@@ -2,9 +2,9 @@
   "files": {
     "RyuuManifestToolV2": {
       "url": "https://raw.githubusercontent.com/ryuulol/rmt/main/linux/RyuuManifestToolV2",
-      "size": 8125336,
-      "md5": "3344921635de4279b33ba77dc9402ed9",
-      "sha256": "1e233c9feca07c90f90564149af09e2e23e867021f8a14151b0b1ee269685ac0"
+      "size": 8089688,
+      "md5": "4cc967016f8464855528ef218e03219d",
+      "sha256": "b06fd42006a002126ac0c9b88388866dbfcfb1bac26c05916c4e4b80ab3e896d"
     },
     "linuxsteam_ticket": {
       "url": "https://raw.githubusercontent.com/ryuulol/ost/main/linux/linuxsteam_ticket",
